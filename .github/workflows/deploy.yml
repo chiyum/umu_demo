@@ -45,7 +45,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "22.24.0"
           cache: "yarn"
 
       # frozen-lockfile 確保 CI build 鎖檔不被動到，可重現性高
